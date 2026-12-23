@@ -11,7 +11,7 @@ Nhóm tái hiện [nghiên cứu của Torregrosa-Domínguez và cộng sự](ht
 | Thành viên | GitHub | Phần phụ trách |
 |---|---|---|
 | Châu Đại Hùng | [@25520619](https://github.com/25520619) | [Mục II](notebooks/tai_hien) · Tái hiện nghiên cứu gốc, kiểm định thống kê và đối chiếu kết quả |
-| Nguyễn Minh Gia Bảo | [@25520148-collab](https://github.com/25520148-collab) | [Mục III](notebooks/02_monte_carlo.ipynb) · Mô phỏng Monte Carlo và phân tích độ nhạy |
+| Nguyễn Minh Gia Bảo | [@25520148-collab](https://github.com/25520148-collab) | [Mục III](notebooks/monte_carlo) · Mô phỏng Monte Carlo và phân tích độ nhạy |
 | Nguyễn Đức Nhân | [@dechnhung](https://github.com/dechnhung) | [Mục IV](notebooks/markov) · Xích Markov theo mùa giải, tổng hợp báo cáo, chuẩn bị bài trình chiếu và quản lý mã nguồn |
 
 ## Mục II · Tái hiện nghiên cứu
@@ -29,7 +29,7 @@ Chạy lần lượt bốn notebook. Notebook 00 tải dữ liệu Zenodo và ki
 
 Trong kịch bản cơ sở, tuyển chọn theo thể chất khiến Q4 còn ít cầu thủ hơn Q1 ở đội một, nhưng những người được chọn ở Q4 có tiềm năng trung bình cao hơn. Kết quả minh họa một cơ chế có thể xảy ra trong mô hình. Tỷ số Q1/Q4 đã được dùng để hiệu chỉnh nên mức khớp của tỷ số này chưa đủ để kiểm chứng mô hình.
 
-[02_monte_carlo.ipynb](notebooks/02_monte_carlo.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/02_monte_carlo.ipynb)
+[02_monte_carlo.ipynb](notebooks/monte_carlo/02_monte_carlo.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/monte_carlo/02_monte_carlo.ipynb)
 
 Chọn **Run all** để chạy độc lập 11 kịch bản, so sánh 50 cặp lứa khi giữ β cố định và hiệu chỉnh lại theo mục II. Notebook tính khoảng tin cậy 95% của ΔT và xuất Hình 4 vào `figures/mc_monte_carlo.png`. Các mốc đối chiếu đã có sẵn trong notebook.
 
