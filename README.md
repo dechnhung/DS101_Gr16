@@ -19,6 +19,15 @@ Chạy lần lượt bốn notebook. Notebook 00 tải dữ liệu Zenodo và ki
 
 Chọn **Run all** để chạy độc lập 11 kịch bản, so sánh 50 cặp lứa khi giữ β cố định và hiệu chỉnh lại theo mục II. Notebook tính khoảng tin cậy 95% của ΔT và xuất Hình 4 vào `figures/mc_monte_carlo.png`. Các mốc đối chiếu đã có sẵn trong notebook.
 
+## Mục IV · Xích Markov theo mùa
+
+1. [01_player_seasons](notebooks/markov/01_player_seasons.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/01_player_seasons.ipynb). Giải nén bộ Transfermarkt bên dưới và chọn `players.csv`, `games.csv`, `appearances.csv`, `player_valuations.csv`. Notebook tạo bảng theo mùa và tải về `markov_input.csv`.
+2. [02_markov](notebooks/markov/02_markov.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/02_markov.ipynb). Tải lên `markov_input.csv` khi được hỏi. Notebook tạo hai ma trận chuyển, tính số mùa liên tục, xác suất đạt Elite hoặc Superstar, khoảng bootstrap 95% và [Hình 5](figures/markov.png).
+
+Khi chạy cục bộ, đặt bốn CSV trong `ds101_inputs/` ở gốc dự án hoặc đặt biến môi trường `DS101_INPUT`. Chạy hai notebook theo thứ tự. Tệp trung gian và bảng kết quả nằm trong `markov_results/`.
+
+Bản dữ liệu dùng cho báo cáo có 9.349 cầu thủ và 31.277 lượt cầu thủ–mùa. Có 17 người thiếu ngày sinh nên không xếp được quý. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2.000 mẫu Q1 rồi 2.000 mẫu Q4.
+
 ## Nguồn dữ liệu
 
 - **Mục II** dùng [dữ liệu nghiên cứu trên Zenodo](https://zenodo.org/records/20514146). Quý sinh được tính theo niên khóa tuyển chọn.

@@ -2,6 +2,9 @@
 __pycache__/
 .venv/
 .env
+/ds101_inputs/
+/markov_results/
+/DS101_States_All_Tables.zip
 
 notebooks/tai_hien/data/
 notebooks/tai_hien/results/
