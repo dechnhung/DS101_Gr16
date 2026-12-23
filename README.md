@@ -35,10 +35,11 @@ Chọn **Run all** để chạy độc lập 11 kịch bản, so sánh 50 cặp 
 
 ## Mục IV · Xích Markov theo mùa
 
-1. [01_player_seasons](notebooks/markov/01_player_seasons.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/01_player_seasons.ipynb). Giải nén bộ Transfermarkt bên dưới và chọn `players.csv`, `games.csv`, `appearances.csv`, `player_valuations.csv`. Notebook tạo bảng theo mùa và tải về `markov_input.csv`.
-2. [02_markov](notebooks/markov/02_markov.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/02_markov.ipynb). Tải lên `markov_input.csv` khi được hỏi. Notebook tạo hai ma trận chuyển, tính số mùa liên tục, xác suất đạt Elite hoặc Superstar, khoảng bootstrap 95% và [Hình 5](figures/markov.png).
+**Chạy nhanh** · [Mở notebook 02 trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/02_markov.ipynb), giữ `CHE_DO = "nhanh"` và chọn **Run all**. Notebook tự tải [chuỗi trạng thái đã thay mã cầu thủ](notebooks/markov/data/markov_input.csv) từ GitHub và kiểm tra SHA-256.
 
-Khi chạy cục bộ, đặt bốn CSV trong `ds101_inputs/` ở gốc dự án hoặc đặt biến môi trường `DS101_INPUT`. Chạy hai notebook theo thứ tự. Tệp trung gian và bảng kết quả nằm trong `markov_results/`.
+**Tái hiện đầy đủ** · [Chạy notebook 01](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/01_player_seasons.ipynb) với bốn CSV gốc. Trong [notebook 02](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/markov/02_markov.ipynb), đổi sang `CHE_DO = "day_du"` và chọn **Run all**. Nếu dùng phiên Colab mới, tải lên `markov_input.csv` do notebook 01 tạo khi được hỏi.
+
+Xem [hướng dẫn chạy cục bộ và cách đọc kết quả](notebooks/markov/README.md), [9 bảng đối chiếu](notebooks/markov/results) và [Hình 5](figures/markov.png).
 
 Bản dữ liệu dùng cho báo cáo có 9.349 cầu thủ và 31.277 lượt cầu thủ–mùa. Có 17 người thiếu ngày sinh nên không xếp được quý. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2.000 mẫu Q1 rồi 2.000 mẫu Q4.
 
