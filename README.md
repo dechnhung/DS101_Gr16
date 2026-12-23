@@ -6,7 +6,17 @@ Nhóm tái hiện [nghiên cứu của Torregrosa-Domínguez và cộng sự](ht
 
 [Đọc toàn văn bài báo gốc tại kho lưu trữ của Đại học CEU](https://hdl.handle.net/10637/25581) (tiếng Anh). Trên trang CEU, chọn tệp Relative_Torregrosa_IntJouSpoSciCoa_2026.pdf để tải xuống.
 
+## Thành viên và phân công
+
+| Thành viên | GitHub | Phần phụ trách |
+|---|---|---|
+| Châu Đại Hùng | [@25520619](https://github.com/25520619) | [Mục II](notebooks/tai_hien) · Tái hiện nghiên cứu gốc, kiểm định thống kê và đối chiếu kết quả |
+| Nguyễn Minh Gia Bảo | [@25520148-collab](https://github.com/25520148-collab) | [Mục III](notebooks/02_monte_carlo.ipynb) · Mô phỏng Monte Carlo và phân tích độ nhạy |
+| Nguyễn Đức Nhân | [@dechnhung](https://github.com/dechnhung) | [Mục IV](notebooks/markov) · Xích Markov theo mùa giải, tổng hợp báo cáo, chuẩn bị bài trình chiếu và quản lý mã nguồn |
+
 ## Mục II · Tái hiện nghiên cứu
+
+Trong mẫu 4.866 cầu thủ, số người sinh đầu niên khóa (Q1) gấp 1,69 lần số người sinh cuối niên khóa (Q4). Sau khi điều chỉnh theo các đặc điểm sự nghiệp và năm sinh, trung bình nhân của giá trị thị trường đỉnh ở Q4 cao hơn Q1 khoảng 13,2%.
 
 Chạy lần lượt bốn notebook. Notebook 00 tải dữ liệu Zenodo và kiểm tra tệp trước khi lọc. Xem [hướng dẫn chạy và chuyển CSV giữa các phiên Colab](notebooks/tai_hien/README.md).
 
@@ -16,6 +26,8 @@ Chạy lần lượt bốn notebook. Notebook 00 tải dữ liệu Zenodo và ki
 - [03_Market_Value_Regression](notebooks/tai_hien/03_Market_Value_Regression.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/tai_hien/03_Market_Value_Regression.ipynb)
 
 ## Mục III · Mô phỏng Monte Carlo
+
+Trong kịch bản cơ sở, tuyển chọn theo thể chất khiến Q4 còn ít cầu thủ hơn Q1 ở đội một, nhưng những người được chọn ở Q4 có tiềm năng trung bình cao hơn. Kết quả minh họa một cơ chế có thể xảy ra trong mô hình. Tỷ số Q1/Q4 đã được dùng để hiệu chỉnh nên mức khớp của tỷ số này chưa đủ để kiểm chứng mô hình.
 
 [02_monte_carlo.ipynb](notebooks/02_monte_carlo.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/02_monte_carlo.ipynb)
 
