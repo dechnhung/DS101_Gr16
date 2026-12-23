@@ -13,6 +13,12 @@ Chạy lần lượt bốn notebook. Notebook 00 tải dữ liệu Zenodo và ki
 - [02_KMeans_Clustering](notebooks/tai_hien/02_KMeans_Clustering.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/tai_hien/02_KMeans_Clustering.ipynb)
 - [03_Market_Value_Regression](notebooks/tai_hien/03_Market_Value_Regression.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/tai_hien/03_Market_Value_Regression.ipynb)
 
+## Mục III · Mô phỏng Monte Carlo
+
+[02_monte_carlo.ipynb](notebooks/02_monte_carlo.ipynb) · [Mở trên Colab](https://colab.research.google.com/github/dechnhung/DS101_Gr16/blob/main/notebooks/02_monte_carlo.ipynb)
+
+Chọn **Run all** để chạy độc lập 11 kịch bản, so sánh 50 cặp lứa khi giữ β cố định và hiệu chỉnh lại theo mục II. Notebook tính khoảng tin cậy 95% của ΔT và xuất Hình 4 vào `figures/mc_monte_carlo.png`. Các mốc đối chiếu đã có sẵn trong notebook.
+
 ## Nguồn dữ liệu
 
 - **Mục II** dùng [dữ liệu nghiên cứu trên Zenodo](https://zenodo.org/records/20514146). Quý sinh được tính theo niên khóa tuyển chọn.
