@@ -28,6 +28,17 @@ Khi chạy cục bộ, đặt bốn CSV trong `ds101_inputs/` ở gốc dự án
 
 Bản dữ liệu dùng cho báo cáo có 9.349 cầu thủ và 31.277 lượt cầu thủ–mùa. Có 17 người thiếu ngày sinh nên không xếp được quý. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2.000 mẫu Q1 rồi 2.000 mẫu Q4.
 
+### Phiên bản dữ liệu Markov dùng cho báo cáo
+
+Bốn tệp CSV có ngày sửa đổi 06/12/2026. Nhóm chạy phân tích ngày 23/12/2026. Để kiểm tra dữ liệu tải từ Kaggle có trùng với bản nhóm sử dụng hay không, hãy đối chiếu mã SHA-256 của từng tệp sau khi giải nén, trước khi chỉnh sửa.
+
+| Tệp | SHA-256 |
+|---|---|
+| players.csv | b94216cf2ff8777b5eddd4fd91402c19e757b366fbdeb4f4437580c302ff2d66 |
+| games.csv | c24da068cc7444e1e345c274d8d2320226cafc02186a17de2cf766eccb8ae79b |
+| appearances.csv | c4ba5327f9005e4a9914c0f78c3b07132ef2cf1a4babda379bbf54ffd207ebec |
+| player_valuations.csv | 9caf4ff707905f71463a04253c5ac640b3ff9575e07912fd7c50365697efa47d |
+
 ## Nguồn dữ liệu
 
 - **Mục II** dùng [dữ liệu nghiên cứu trên Zenodo](https://zenodo.org/records/20514146). Quý sinh được tính theo niên khóa tuyển chọn.
