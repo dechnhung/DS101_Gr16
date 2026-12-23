@@ -4,6 +4,8 @@
 
 Nhóm tái hiện [nghiên cứu của Torregrosa-Domínguez và cộng sự](https://doi.org/10.1177/17479541261467863) và mở rộng phân tích bằng mô phỏng Monte Carlo và xích Markov.
 
+[Đọc toàn văn bài báo gốc tại kho lưu trữ của Đại học CEU](https://hdl.handle.net/10637/25581) (tiếng Anh). Trên trang CEU, chọn tệp Relative_Torregrosa_IntJouSpoSciCoa_2026.pdf để tải xuống.
+
 ## Mục II · Tái hiện nghiên cứu
 
 Chạy lần lượt bốn notebook. Notebook 00 tải dữ liệu Zenodo và kiểm tra tệp trước khi lọc. Xem [hướng dẫn chạy và chuyển CSV giữa các phiên Colab](notebooks/tai_hien/README.md).
