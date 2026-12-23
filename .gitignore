@@ -2,3 +2,7 @@
 __pycache__/
 .venv/
 .env
+
+notebooks/tai_hien/data/
+notebooks/tai_hien/results/
+notebooks/tai_hien/figures/
