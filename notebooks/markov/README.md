@@ -16,7 +16,7 @@ Cài các thư viện trong [requirements.txt](../../requirements.txt). Mở [01
 
 ## Dữ liệu và kết quả
 
-Từ 31.277 lượt cầu thủ–mùa, notebook 01 tạo 9.349 chuỗi. Trong bản công khai, `player_id` là số thứ tự 1–9.349 theo mã gốc tăng dần. Tệp chỉ lưu số thứ tự, 12 mùa từ 2012/13 đến 2023/24 và quý sinh theo lịch dương. Có 17 cầu thủ thiếu quý sinh. Việc thay mã giữ nguyên thứ tự lấy mẫu và không bảo đảm ẩn danh tuyệt đối.
+Từ 31.277 lượt cầu thủ–mùa, notebook 01 tạo 9.349 chuỗi. Trong bản công khai, `player_id` là số thứ tự 1–9.349 theo mã gốc tăng dần. Tệp chỉ lưu số thứ tự, 12 mùa từ 2012/13 đến 2023/24 và quý sinh theo lịch dương. Đã [bổ sung 17 ngày sinh từ DFB](So_sanh_quy_sinh.md) cho các ô trống, đủ 9.349 quý sinh. Bảng [nguồn](data/birth_dates_dfb.csv) dùng mã gốc, không ghép trực tiếp với số thứ tự trong bản công khai. Việc thay mã giữ nguyên thứ tự lấy mẫu và không bảo đảm ẩn danh tuyệt đối.
 
 Các trạng thái s1–s4 lần lượt là Squad Player, Role Player, Consolidated Elite và Superstar. s5 biểu thị lần vắng mặt đầu tiên và mọi mùa sau đó. Ô trống đứng trước lần ra sân đầu tiên. NA là mùa thiếu dữ liệu phân hạng. Không nối lượt chuyển qua mùa thiếu.
 
@@ -25,7 +25,7 @@ Hai chế độ ghi kết quả vào `markov_results/` và đồ thị vào `fig
 | Tệp tham chiếu | Nội dung |
 |---|---|
 | [season_coverage](results/season_coverage.csv), [thresholds](results/thresholds.csv) | Độ phủ theo giải và mùa, ngưỡng phân hạng theo vị trí và mùa từ notebook 01 |
-| [Q1_counts](results/Q1_counts.csv), [Q4_counts](results/Q4_counts.csv) | 7.490 lượt chuyển Q1 và 4.507 lượt chuyển Q4 |
+| [Q1_counts](results/Q1_counts.csv), [Q4_counts](results/Q4_counts.csv) | 7.504 lượt chuyển Q1 và 4.509 lượt chuyển Q4 |
 | [Q1_P](results/Q1_P.csv), [Q4_P](results/Q4_P.csv) | Ma trận xác suất chuyển ở Bảng VI và VII, gồm hàng hấp thụ |
 | [Q1_summary](results/Q1_summary.csv), [Q4_summary](results/Q4_summary.csv) | Ma trận cơ bản, số mùa kỳ vọng và xác suất đạt Elite hoặc Superstar trước lần vắng mặt đầu tiên |
 | [markov_ci](results/markov_ci.csv) | Chênh lệch số mùa Q4 trừ Q1 và khoảng tin cậy bootstrap 95% |
