@@ -16,7 +16,7 @@ Nhóm tái hiện [nghiên cứu của Torregrosa-Domínguez và cộng sự](ht
 
 ## Mục II · Tái hiện nghiên cứu
 
-Trong mẫu 4.866 cầu thủ, số người sinh đầu niên khóa (Q1) gấp 1,69 lần số người sinh cuối niên khóa (Q4). Nhóm kiểm tra H1 và H2. Mô hình hồi quy cho H3 nằm ngoài phạm vi báo cáo.
+Trong mẫu 4,866 cầu thủ, số người sinh đầu niên khóa (Q1) gấp 1.69 lần số người sinh cuối niên khóa (Q4). Nhóm kiểm tra H1 và H2. Mô hình hồi quy cho H3 nằm ngoài phạm vi báo cáo.
 
 Tải `ZENODO_updated.csv` từ [Zenodo](https://zenodo.org/records/20514146) rồi chạy lần lượt 00, 01 và 02. Xem [hướng dẫn chạy và chuyển CSV giữa các phiên Colab](notebooks/tai_hien/README.md).
 
@@ -36,9 +36,9 @@ Trong kịch bản cơ sở, tuyển chọn theo thể chất khiến Q4 còn í
 
 Chọn **Run all** để chạy độc lập 11 kịch bản, so sánh 50 cặp lứa khi giữ β cố định. Notebook tính khoảng tin cậy 95% của ΔT và xuất Hình 4 vào `figures/Hinh_4_Monte_Carlo_DS101.png`. Các mốc đối chiếu đã có sẵn trong notebook.
 
-**Đối chiếu mục III-D.** Số liệu trong báo cáo lấy từ output đã lưu trong notebook. Hai kịch bản giữ cùng β của mô hình cơ sở (0,765380859375) và cùng 50 mã lứa. Khi δ tăng từ 0 lên 0,05, ΔT tăng từ 0,132 lên 0,229 và Q1/Q4 giảm từ 1,595 xuống 1,331.
+**Đối chiếu mục III-D.** Số liệu trong báo cáo lấy từ output đã lưu trong notebook. Hai kịch bản giữ cùng β của mô hình cơ sở (0.765380859375) và cùng 50 mã lứa. Khi δ tăng từ 0 lên 0.05, ΔT tăng từ 0.132 lên 0.229 và Q1/Q4 giảm từ 1.595 xuống 1.331.
 
-Kết quả chạy lại có thể lệch nhẹ giữa các máy dù cùng seed và phiên bản thư viện. Trong một lần kiểm tra trên Linux, β xấp xỉ 0,770 và ΔT xấp xỉ 0,135. Thứ tự các chỉ số do `np.argpartition` trả về có thể ảnh hưởng cách ghép nhiễu với cầu thủ ở vòng sau. Kết luận về chiều chênh lệch vẫn giữ nguyên.
+Kết quả chạy lại có thể lệch nhẹ giữa các máy dù cùng seed và phiên bản thư viện. Trong một lần kiểm tra trên Linux, β xấp xỉ 0.770 và ΔT xấp xỉ 0.135. Thứ tự các chỉ số do `np.argpartition` trả về có thể ảnh hưởng cách ghép nhiễu với cầu thủ ở vòng sau. Kết luận về chiều chênh lệch vẫn giữ nguyên.
 
 ## Mục IV · Xích Markov theo mùa
 
@@ -48,7 +48,7 @@ Kết quả chạy lại có thể lệch nhẹ giữa các máy dù cùng seed 
 
 Xem [hướng dẫn chạy cục bộ và cách đọc kết quả](notebooks/markov/README.md), [9 bảng đối chiếu](notebooks/markov/results) và [Hình 5](figures/markov.png).
 
-Bản dữ liệu dùng cho báo cáo có 9.349 cầu thủ và 31.277 lượt cầu thủ–mùa. Nhóm đã [bổ sung 17 ngày sinh từ DFB](notebooks/markov/data/birth_dates_dfb.csv) để xác định quý sinh của cả 9.349 cầu thủ. Q1 có 3.012 cầu thủ với 7.504 lượt chuyển, Q4 có 1.791 cầu thủ với 4.509 lượt chuyển. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2.000 mẫu Q1 rồi 2.000 mẫu Q4.
+Bản dữ liệu dùng cho báo cáo có 9,349 cầu thủ và 31,277 lượt cầu thủ–mùa. Nhóm đã [bổ sung 17 ngày sinh từ DFB](notebooks/markov/data/birth_dates_dfb.csv) để xác định quý sinh của cả 9,349 cầu thủ. Q1 có 3,012 cầu thủ với 7,504 lượt chuyển, Q4 có 1,791 cầu thủ với 4,509 lượt chuyển. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2,000 mẫu Q1 rồi 2,000 mẫu Q4.
 
 ### Phiên bản dữ liệu Markov dùng cho báo cáo
 
