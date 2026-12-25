@@ -41,7 +41,7 @@ Chọn **Run all** để chạy độc lập 11 kịch bản, so sánh 50 cặp 
 
 Xem [hướng dẫn chạy cục bộ và cách đọc kết quả](notebooks/markov/README.md), [9 bảng đối chiếu](notebooks/markov/results) và [Hình 5](figures/markov.png).
 
-Bản dữ liệu dùng cho báo cáo có 9.349 cầu thủ và 31.277 lượt cầu thủ–mùa. Có 17 người thiếu ngày sinh nên không xếp được quý. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2.000 mẫu Q1 rồi 2.000 mẫu Q4.
+Bản dữ liệu dùng cho báo cáo có 9.349 cầu thủ và 31.277 lượt cầu thủ–mùa. Nhóm đã [bổ sung 17 ngày sinh từ DFB](notebooks/markov/data/birth_dates_dfb.csv) để xác định quý sinh của cả 9.349 cầu thủ. Q1 có 3.012 cầu thủ với 7.504 lượt chuyển, Q4 có 1.791 cầu thủ với 4.509 lượt chuyển. Dữ liệu nguồn có thể thay đổi theo lần cập nhật. Bootstrap dùng PCG64 với hạt giống 42, sắp theo mã cầu thủ tăng dần, lấy 2.000 mẫu Q1 rồi 2.000 mẫu Q4.
 
 ### Phiên bản dữ liệu Markov dùng cho báo cáo
 
