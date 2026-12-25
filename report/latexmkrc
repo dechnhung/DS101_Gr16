@@ -1,3 +1,0 @@
-# Use XeLaTeX for Vietnamese text when the project is opened with the default PDF build.
-$pdf_mode = 5;
-$pdflatex = 'xelatex %O %S';
