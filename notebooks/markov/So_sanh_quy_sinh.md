@@ -6,13 +6,28 @@ Cả bốn khoảng tin cậy 95% cho chênh lệch Q4 − Q1 vẫn chứa 0. Ch
 
 | Nhóm | Trước | Sau | Thêm |
 |---|---:|---:|---:|
-| Q1 | 3.004 | 3.012 | 8 |
-| Q2 | 2.401 | 2.404 | 3 |
-| Q3 | 2.138 | 2.142 | 4 |
-| Q4 | 1.789 | 1.791 | 2 |
+| Q1 | 3,004 | 3,012 | 8 |
+| Q2 | 2,401 | 2,404 | 3 |
+| Q3 | 2,138 | 2,142 | 4 |
+| Q4 | 1,789 | 1,791 | 2 |
 | Thiếu quý | 17 | 0 | −17 |
 
-Giữ nguyên 9.349 chuỗi, 31.277 lượt cầu thủ–mùa và ngưỡng phân hạng. Trong nhóm bổ sung, Norman Theuerkauf (Q1) và Deniz Dogan (Q4) chỉ có mùa chưa phân hạng nên không tạo lượt chuyển hợp lệ.
+Giữ nguyên 9,349 chuỗi, 31,277 lượt cầu thủ–mùa và ngưỡng phân hạng. Bổ sung ngày sinh giúp xác định quý sinh, không bổ sung định giá hay vị trí thi đấu.
+
+### Vì sao có cầu thủ không đóng góp lượt chuyển?
+
+Trong 10 người mới xác định thuộc Q1 hoặc Q4, có hai người không tạo cặp hợp lệ. Cả hai đều thi đấu tại Bundesliga 2013/14. Bảng `player_seasons` không ghi nhận định giá dương hợp lệ trong mùa này nên không thể xếp hạng, dù số phút và vị trí đã biết.
+
+| Cầu thủ | Quý | Trận | Phút | Chuỗi đầu tiên |
+|---|---|---:|---:|---|
+| Norman Theuerkauf | Q1 | 29 | 2,289 | NA (2013/14) → s5 (2014/15) |
+| Deniz Dogan | Q4 | 23 | 1,801 | NA (2013/14) → s5 (2014/15) |
+
+Trong [notebook 01](01_player_seasons.ipynb), `classify` cần cả số phút, định giá mùa và các phân vị theo vị trí. Thiếu dữ liệu thì giữ NA. Trong [notebook 02](02_markov.ipynb), `count_pairs` chỉ đếm hai mùa liên tiếp có hạng đầu s1–s4 và hạng sau s1–s5. Vì thế NA → s5 và s5 → s5 đều không được đếm. Hai người vẫn được tính vào số cầu thủ và được lấy mẫu lại với bảng đếm bằng 0.
+
+Theuerkauf trở lại mùa 2023/24 và được xếp Role (s2) trong bảng quan sát với 1,258 phút và định giá cao nhất 300,000 euro. Bảng hấp thụ giữ s5 từ lần vắng mặt đầu tiên. Dogan chỉ có mùa 2013/14 trong dữ liệu năm giải đang xét.
+
+Nếu xét đủ 17 người, còn Marc Vucinovic (Q3) cũng không có lượt chuyển hợp lệ vì thiếu nhóm vị trí để tính phân vị mùa 2014/15. Q3 nằm ngoài so sánh Q1–Q4.
 
 ## Số mùa kỳ vọng, gồm mùa hiện tại
 
@@ -23,9 +38,9 @@ Giữ nguyên 9.349 chuỗi, 31.277 lượt cầu thủ–mùa và ngưỡng ph�
 | Elite | 6.0721 → 6.0666 | 6.4820 → 6.4820 | 0.4099 → 0.4154 | [-0.0812, 0.9421] | [-0.1006, 0.9513] |
 | Superstar | 7.0887 → 7.0832 | 7.6328 → 7.6327 | 0.5441 → 0.5495 | [-0.2117, 1.3283] | [-0.1972, 1.3197] |
 
-Bootstrap theo cầu thủ với PCG64, seed 42, 2.000 lần mỗi quý. Kích thước mẫu thay đổi nên các lần lấy mẫu giữa hai phiên bản không ghép cặp.
+Bootstrap theo cầu thủ với PCG64, seed 42, 2,000 lần mỗi quý. Kích thước mẫu thay đổi nên các lần lấy mẫu giữa hai phiên bản không ghép cặp.
 
-## Q1 · 7490 → 7504 lượt chuyển
+## Q1 · 7,490 → 7,504 lượt chuyển
 
 Các ô thay đổi trong ma trận MLE. Các hàng còn lại giữ nguyên, kể cả hàng hấp thụ.
 
@@ -47,7 +62,7 @@ Xác suất đạt Elite hoặc Superstar trước Exit thay đổi như sau.
 - Từ Squad giảm từ 4.8567% xuống 4.8346%.
 - Từ Role giảm từ 21.0237% xuống 20.9722%.
 
-## Q4 · 4507 → 4509 lượt chuyển
+## Q4 · 4,507 → 4,509 lượt chuyển
 
 Các ô thay đổi trong ma trận MLE. Các hàng còn lại giữ nguyên, kể cả hàng hấp thụ.
 
@@ -91,3 +106,4 @@ Xác suất đạt Elite hoặc Superstar trước Exit thay đổi như sau.
 ## Tái hiện
 
 Chạy notebook 01 với BO_SUNG = False cho bản trước (commit c0097a8) hoặc True cho bản sau. Sau mỗi lần chạy, chọn chế độ day_du trong notebook 02 và lưu kết quả riêng trước khi chạy tiếp. Chế độ nhanh dùng bản đã bổ sung.
+
