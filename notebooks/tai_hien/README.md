@@ -13,3 +13,5 @@ Nhóm giữ quý sinh của dữ liệu công bố và phân tích chung toàn m
 ## Tham khảo ngoài phạm vi báo cáo
 
 [03_Market_Value_Regression.ipynb](03_Market_Value_Regression.ipynb) dùng data_labeled_4866.csv để khảo sát H3. Có thể bỏ qua notebook này khi tái hiện báo cáo.
+
+Notebook 00 đối chiếu MD5 của CSV gốc với mã do Zenodo công bố. Giữ nguyên tệp tải về trước khi chạy.
